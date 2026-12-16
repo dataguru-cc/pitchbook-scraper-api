@@ -71,20 +71,42 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "topic": "string",
-  "source_url": "https://example.com/...",
-  "results_count": 0,
+  "topic": null,
+  "source_url": "https://pitchbook.com/news",
+  "results_count": 20,
   "results": [
     {
-      "position": 0,
-      "title": "string",
-      "url": "https://example.com/...",
-      "content_type": "string",
-      "category": "string",
-      "summary": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "read_time": "string",
-      "image": "string"
+      "position": 5,
+      "title": "94% of AI assistant funding is in startups Big Tech could copy today",
+      "url": "https://pitchbook.com/news/articles/94-of-ai-assistant-funding-is-in-startups-big-tech-could-copy-today",
+      "content_type": "article",
+      "category": "AI & ML",
+      "summary": null,
+      "date": "Today",
+      "read_time": "2 min read",
+      "image": null
+    },
+    {
+      "position": 11,
+      "title": "Artificial Intelligence Outlook: Generational Opportunities Emerge—Our Top 12 Investment Ideas",
+      "url": "https://pitchbook.com/news/reports/2027-artificial-intelligence-outlook-generational-opportunities-emerge-our-top-12-investment-ideas",
+      "content_type": "report",
+      "category": "AI Outlook",
+      "summary": "Our 2027 Artificial Intelligence Outlook identifies the top AI subsectors to watch within our emerging technology verticals in the upcoming year.",
+      "date": "November 23rd, 2026",
+      "read_time": null,
+      "image": "https://pitchbook.brightspotcdn.com/dims4/default/5734517/2147483647/strip/true/crop/1650x2200+50+0/resize/375x500!/quality/90/?url=https%3A%2F%2Fk2-prod-pitchbook-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8e%2Ff6%2F531ad7c548a19c32015de540bc7c%2F2027-outlooks-ai-socials-1700x2200-vertical-cover.png"
+    },
+    {
+      "position": 12,
+      "title": "Sector-by-Sector PE Outlook",
+      "url": "https://pitchbook.com/news/reports/2027-sector-by-sector-pe-outlook",
+      "content_type": "report",
+      "category": "Industry PE Outlook",
+      "summary": "Our 2027 Sector-by-Sector PE Outlook forecasts trends that will shape PE-backed industries in the upcoming year.",
+      "date": "November 23rd, 2026",
+      "read_time": null,
+      "image": "https://pitchbook.brightspotcdn.com/dims4/default/0537d18/2147483647/strip/true/crop/1650x2200+0+0/resize/375x500!/quality/90/?url=https%3A%2F%2Fk2-prod-pitchbook-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Fb8%2Ff76c43044237a6f8c3883d094cc5%2F2027-outlooks-industry-pe-socials-1700x2200-vertical-cover.png"
     }
   ],
   "_metadata": {
@@ -129,34 +151,50 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "url": "https://example.com/...",
-  "content_type": "string",
-  "title": "string",
-  "subtitle": "string",
-  "description": "string",
+  "url": "https://pitchbook.com/news/articles/unicorn-startups-list-trends",
+  "content_type": "article",
+  "title": "Unicorn companies tracker",
+  "subtitle": "Our global unicorn tracker allows you to see all the billion-dollar companies formed since 2016. Explore trends in unicorn formation by filtering for geography or date.",
+  "description": "Meet the latest billion-dollar startups. Explore trends in unicorn formation over time, by industry and location.",
   "authors": [
     {
-      "name": "string",
-      "url": "https://example.com/..."
+      "name": "Jordan Rubio",
+      "url": "https://pitchbook.com/news/author/jordan-rubio"
     }
   ],
-  "published_at": "2026-01-01T12:00:00Z",
-  "modified_at": "2026-01-01T12:00:00Z",
-  "section": "string",
+  "published_at": "2026-12-01T18:00:00",
+  "modified_at": "2026-12-01T20:52:25.091",
+  "section": "Dashboards & Tools",
   "tags": [
-    "string"
+    "Startups",
+    "Unicorns",
+    "Venture Capital",
+    "Data Visualization",
+    "VC Valuations"
   ],
-  "image": "string",
-  "image_alt": "string",
-  "body": "string",
+  "image": "https://pitchbook.brightspotcdn.com/dims4/default/70f90ee/2147483647/strip/true/crop/1000x563+0+29/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-pitchbook-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F08%2F75%2F1fec9cbfd324df07dbf3cf46c164%2Funi1000.jpg",
+  "image_alt": "uni1000.jpg",
+  "body": "PitchBook’s unicorn tracker contains all new unicorn companies formed since the beginning of 2016. Explore trends in unicorn formation by filtering the chart below by time period or geography. Click on any bar to see the list of unicorns that were created in that period.\n\nWhat is a unicorn company?\n\nThe term unicorn usually describes startups that are valued at more than $1 billion . But that…",
   "paragraphs": [
-    "string"
+    "PitchBook’s unicorn tracker contains all new unicorn companies formed since the beginning of 2016. Explore trends in unicorn formation by filtering the chart below by time period or geography. Click on any bar to see the list of unicorns that were created in that period.",
+    "What is a unicorn company?",
+    "The term unicorn usually describes startups that are valued at more than $1 billion . But that definition has its pitfalls—after all, who decides what qualifies as a startup?",
+    "For that reason, PitchBook defines a unicorn more narrowly as a venture-backed company that raised a round at post-money valuation of $1 billion or more. We stop considering the company a unicorn if it is no longer venture-backed because it goes public or is acquired, or if its valuation falls below the $1 billion threshold—for example, because it went out of business or had a down round.",
+    "How many unicorn companies are there in the world?"
   ],
-  "word_count": 0,
+  "word_count": 580,
   "links": [
     {
-      "text": "string",
-      "url": "https://example.com/..."
+      "text": "startups that are valued at more than $1 billion",
+      "url": "https://pitchbook.com/blog/what-is-a-unicorn"
+    },
+    {
+      "text": "Cowboy Ventures",
+      "url": "https://pitchbook.com/profiles/investor/54892-09"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://pitchbook.com/profiles/company/10695-52"
     }
   ],
   "_metadata": {
@@ -201,130 +239,240 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "url": "https://example.com/...",
-  "pitchbook_id": "1234567890",
-  "profile_kind": "string",
-  "name": "string",
-  "logo": "string",
-  "description": "string",
-  "overview": {},
-  "website": "string",
-  "social_links": {},
+  "url": "https://pitchbook.com/profiles/company/54782-29",
+  "pitchbook_id": "54782-29",
+  "profile_kind": "company",
+  "name": "Stripe",
+  "logo": "https://image.pitchbook.com/myiyrcWQFQ4FmsDfgLyHzNw9QYK1769706917290_200x200",
+  "description": "Developer of an online financial infrastructure platform designed to accept payments, grow revenue, and accelerate new business opportunities. The company offers a developer-centric, API-driven payments platform that simplifies payment infrastructure complexity and provides a suite of ancillary commerce enablement and financial services products, enabling companies to accept payments, send…",
+  "overview": {
+    "year_founded": "2010",
+    "status": "Private",
+    "employees": "10,000",
+    "latest_deal_type": "Debt",
+    "latest_deal_amount": "$418K",
+    "investors": "166"
+  },
+  "website": "http://www.stripe.com",
+  "social_links": {
+    "linkedin": "https://www.linkedin.com/company/stripe",
+    "x": "https://twitter.com/stripe",
+    "facebook": "https://www.facebook.com/StripeHQ"
+  },
   "verticals": [
-    "string"
+    "SaaS",
+    "Artificial Intelligence & Machine Learning",
+    "FinTech",
+    "Mobile"
   ],
   "corporate_office": [
-    "string"
+    "354 Oyster Point Boulevard",
+    "South San Francisco, CA 94080",
+    "United States"
   ],
-  "phone": "string",
+  "phone": null,
   "address": {
-    "street": "string",
-    "city": "string",
-    "region": "string",
-    "postal_code": "string",
-    "country": "string"
+    "street": "354 Oyster Point Boulevard",
+    "city": "South San Francisco",
+    "region": "California",
+    "postal_code": "94080",
+    "country": "United States"
   },
-  "general_information": {},
+  "general_information": {
+    "formerly_known_as": "DevPayments, HGSC, SlashDevSlashFinance",
+    "ownership_status": "Privately Held (backing)",
+    "financing_status": "Venture Capital-Backed",
+    "primary_industry": "Other Financial Services",
+    "other_industries": "Financial Software"
+  },
   "funding_rounds": {
-    "total": 0,
+    "total": 10,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "deal_type": "30. Debt - General",
+        "date": null,
+        "amount": "$418K",
+        "raised_to_date": null,
+        "post_val": null,
+        "status": "Completed",
+        "stage": "Profitable",
+        "profile_url": null
+      },
+      {
+        "deal_type": "22. Later Stage VC",
+        "date": "08-Jan-2024",
+        "amount": null,
+        "raised_to_date": "$9.7B",
+        "post_val": null,
+        "status": "Completed",
+        "stage": "Generating Revenue",
+        "profile_url": null
       }
     ]
   },
   "competitors": {
-    "total": 0,
+    "total": 120,
     "items": [
       {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "investors": {
-    "total": 0,
-    "items": [
+        "company_name": "Payscout",
+        "financing_status": "Venture Capital-Backed",
+        "location": "Sherman Oaks, CA",
+        "employees": null,
+        "total_raised": null,
+        "last_financing_date_type": null,
+        "last_financing_amount": null,
+        "profile_url": "https://pitchbook.com/profiles/company/96534-82"
+      },
       {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "investments": {
-    "total": 0,
-    "items": [
-      {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "affiliates": {
-    "total": 0,
-    "items": [
-      {
-        "profile_url": "https://example.com/..."
+        "company_name": "Matchmove",
+        "financing_status": "Venture Capital-Backed",
+        "location": "Singapore, Singapore",
+        "employees": null,
+        "total_raised": null,
+        "last_financing_date_type": null,
+        "last_financing_amount": null,
+        "profile_url": "https://pitchbook.com/profiles/company/89601-85"
       }
     ]
   },
   "patents": {
-    "total": 0,
+    "total": 5,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "publication_id": "US-12725150-B1",
+        "patent_title": "Systems and methods for controlling execution of operations across services distributed in networked environments via network operation protocols",
+        "status": "Active",
+        "first_filing_date": "10-Dec-2025",
+        "technology_cpc": null,
+        "citations": null,
+        "profile_url": null
+      },
+      {
+        "publication_id": "US-20260300467-A1",
+        "patent_title": "Systems and methods for configuration of execution of authorization processes for access to a distributed service system",
+        "status": "Pending",
+        "first_filing_date": "31-Mar-2025",
+        "technology_cpc": "G06F21/44",
+        "citations": null,
+        "profile_url": null
       }
     ]
   },
-  "exits": {
-    "total": 0,
+  "investors": {
+    "total": 166,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "investor_name": "Irving Investors",
+        "investor_type": "Growth/Expansion",
+        "holding": "Minority",
+        "investor_since": null,
+        "participating_rounds": null,
+        "profile_url": null
+      },
+      {
+        "investor_name": "Robinhood Ventures (Menlo Park)",
+        "investor_type": "Venture Capital",
+        "holding": "Minority",
+        "investor_since": null,
+        "participating_rounds": null,
+        "profile_url": null
       }
     ]
   },
-  "funds": {
-    "total": 0,
+  "investments": {
+    "total": 137,
     "items": [
       {
-        "profile_url": "https://example.com/..."
+        "company_name": "ArchAstro",
+        "deal_date": "30-Nov-2026",
+        "deal_type": "Merger/Acquisition",
+        "deal_size": null,
+        "industry": "Business/Productivity Software",
+        "lead_partner": null,
+        "profile_url": "https://pitchbook.com/profiles/company/1505162-08"
+      },
+      {
+        "company_name": "OpenRouter",
+        "deal_date": "10-Nov-2026",
+        "deal_type": "Merger/Acquisition",
+        "deal_size": null,
+        "industry": "Business/Productivity Software",
+        "lead_partner": null,
+        "profile_url": "https://pitchbook.com/profiles/company/593134-93"
       }
     ]
   },
-  "co_investors": {
-    "total": 0,
+  "affiliates": {
+    "total": 20,
     "items": [
       {
-        "profile_url": "https://example.com/..."
-      }
-    ]
-  },
-  "benchmark": {
-    "total": 0,
-    "items": [
+        "name": "ArchAstro",
+        "industry": null,
+        "location": "Seattle, WA",
+        "year_founded": "2026",
+        "profile_url": "https://pitchbook.com/profiles/company/1505162-08"
+      },
       {
-        "profile_url": "https://example.com/..."
+        "name": "OpenRouter",
+        "industry": null,
+        "location": "New York, NY",
+        "year_founded": "2023",
+        "profile_url": "https://pitchbook.com/profiles/company/593134-93"
       }
     ]
   },
   "related_news": [
     {
-      "title": "string",
-      "summary": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "url": "https://example.com/...",
-      "image": "string"
+      "title": "Stripe’s $7B+ OpenRouter deal signals shift to AI plumbing",
+      "summary": "With its latest AI acquisition, Stripe is proving the fintech AI playbook is all about owning the infrastructure stack.",
+      "date": "Aug 19, 2026",
+      "url": "https://pitchbook.com/news/articles/stripes-openrouter-deal-shift-to-ai-plumbing",
+      "image": "https://pitchbook.brightspotcdn.com/52/45/bf6a20254db08fb6318674915994/gettyimages-1322377127.jpg"
+    },
+    {
+      "title": "Stripe and Advent's bid for PayPal is not irresistible",
+      "summary": "The bid values the business at 7x EBITDA, less than has been paid for weaker payments businesses.",
+      "date": "Jul 15, 2026",
+      "url": "https://pitchbook.com/news/articles/stripe-and-advents-bid-for-paypal-is-not-irresistible",
+      "image": "https://pitchbook.brightspotcdn.com/aa/77/29d94a3640cd935f0949763e4411/gettyimages-2262985909.jpg"
+    },
+    {
+      "title": "The world's most valuable VC-backed companies",
+      "summary": "The PitchBook 100 is a ranking of the highest-valued venture-capital-backed companies along with recent secondary pricing data",
+      "date": "Oct 2, 2026",
+      "url": "https://pitchbook.com/news/articles/pitchbook-100-most-valuable-vc-backed-startup-companies",
+      "image": "https://pitchbook.brightspotcdn.com/6d/d3/45ba2ea44a78ad4900e1d24a9dd1/data-tools-vcunicorns-euro-header-image.png"
     }
   ],
   "related_research": [
     {
-      "title": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "url": "https://example.com/..."
+      "title": "AI Report: Fundraising Surpasses $500 Billion in 2026, a New Record",
+      "date": "November 4, 2026",
+      "url": "https://pitchbook.com/news/reports/q3-2026-ai-report-fundraising-surpasses-500-billion-in-2026-a-new-record"
+    },
+    {
+      "title": "Fintech Report: A Selective Investment Environment Favoring AI-Native Bets",
+      "date": "October 22, 2026",
+      "url": "https://pitchbook.com/news/reports/q3-2026-fintech-report-a-selective-investment-environment-favoring-ai-native-bets"
+    },
+    {
+      "title": "Enterprise SaaS Report: VC Funding Rebounds Beneath Quarter's Headline Decline",
+      "date": "August 3, 2026",
+      "url": "https://pitchbook.com/news/reports/q2-2026-enterprise-saas-report-vc-funding-rebounds-beneath-quarters-headline-decline"
     }
   ],
   "faqs": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "When was Stripe founded?",
+      "answer": "Stripe was founded in 2010."
+    },
+    {
+      "question": "Where is Stripe headquartered?",
+      "answer": "Stripe is headquartered in South San Francisco, CA."
+    },
+    {
+      "question": "What is the size of Stripe?",
+      "answer": "Stripe has 10,000 total employees."
     }
   ],
   "_metadata": {
@@ -371,19 +519,37 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "page": 0,
-  "total_pages": 0,
-  "results_count": 0,
+  "query": "stripe",
+  "page": 1,
+  "total_pages": 8,
+  "results_count": 15,
   "results": [
     {
-      "position": 0,
-      "name": "string",
-      "profile_type": "string",
-      "profile_kind": "string",
-      "pitchbook_id": "1234567890",
-      "url": "https://example.com/...",
-      "logo": "string"
+      "position": 1,
+      "name": "Stripe Theory",
+      "profile_type": "Company",
+      "profile_kind": "company",
+      "pitchbook_id": "439834-78",
+      "url": "https://pitchbook.com/profiles/company/439834-78",
+      "logo": "https://image.pitchbook.com/llGaQS51jLDbvGoisogvTOq35qI1785304888993_200x200"
+    },
+    {
+      "position": 2,
+      "name": "Stripe Communications",
+      "profile_type": "Company",
+      "profile_kind": "company",
+      "pitchbook_id": "144558-37",
+      "url": "https://pitchbook.com/profiles/company/144558-37",
+      "logo": "https://image.pitchbook.com/0Jsg5eWOQYbBxfffq2BLiSlDz9Q1682670529792_200x200"
+    },
+    {
+      "position": 3,
+      "name": "Stripe",
+      "profile_type": "Company",
+      "profile_kind": "company",
+      "pitchbook_id": "54782-29",
+      "url": "https://pitchbook.com/profiles/company/54782-29",
+      "logo": "https://image.pitchbook.com/myiyrcWQFQ4FmsDfgLyHzNw9QYK1769706917290_200x200"
     }
   ],
   "_metadata": {
