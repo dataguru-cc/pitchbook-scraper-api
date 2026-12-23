@@ -11,7 +11,7 @@ Scrape PitchBook with a JSON API. This repo has working Python examples for Data
 | [PitchBook Latest News](#pitchbook-latest-news) | Get the latest PitchBook news articles and research reports on venture capital, private equity, M&A and credit, with headlines, topics, dates, summaries and article URLs. | $0.0012 | [https://dataguru.cc/apis/pitchbook-news-latest/](https://dataguru.cc/apis/pitchbook-news-latest/) |
 | [PitchBook News Article Details](#pitchbook-news-article-details) | Get a PitchBook news article or report page from its URL, including headline, sub-headline, authors, publish date, section, tags, lead image and full article text. | $0.0022 | [https://dataguru.cc/apis/pitchbook-news-details/](https://dataguru.cc/apis/pitchbook-news-details/) |
 | [PitchBook Profile Details](#pitchbook-profile-details) | Get a company, investor or fund profile from its PitchBook profile URL, including description, quick facts, website, headquarters, industries and verticals, funding rounds, investors, investments and acquisitions, exits, competitors, subsidiaries, patents, related news and FAQs. | $0.0022 | [https://dataguru.cc/apis/pitchbook-profile-details/](https://dataguru.cc/apis/pitchbook-profile-details/) |
-| [PitchBook Profile Search](#pitchbook-profile-search) | Search PitchBook by company, investor or firm name and get matching profiles with their type, PitchBook ID, profile URL and logo. | $0.0012 | [https://dataguru.cc/apis/pitchbook-profile-search/](https://dataguru.cc/apis/pitchbook-profile-search/) |
+| [PitchBook Profile Search](#pitchbook-profile-search) | Search PitchBook by company, investor or firm name and get matching profiles with their type, PitchBook ID, profile URL and logo. | $0.0244 | [https://dataguru.cc/apis/pitchbook-profile-search/](https://dataguru.cc/apis/pitchbook-profile-search/) |
 
 ## Quick start
 
@@ -493,7 +493,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search PitchBook by company, investor or firm name and get matching profiles with their type, PitchBook ID, profile URL and logo.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/profiles/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0244 per request ($24.40 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pitchbook-profile-search/
 - Documentation: https://dataguru.cc/documentation/pitchbook-profile-search/
