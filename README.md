@@ -2,15 +2,15 @@
 
 Scrape PitchBook with a JSON API. This repo has working Python examples for DataGuru's PitchBook scraper APIs: PitchBook Latest News, PitchBook News Article Details, PitchBook Profile Details and PitchBook Profile Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0027 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## PitchBook APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [PitchBook Latest News](#pitchbook-latest-news) | Get the latest PitchBook news articles and research reports on venture capital, private equity, M&A and credit, with headlines, topics, dates, summaries and article URLs. | $0.0012 | [https://dataguru.cc/apis/pitchbook-news-latest/](https://dataguru.cc/apis/pitchbook-news-latest/) |
-| [PitchBook News Article Details](#pitchbook-news-article-details) | Get a PitchBook news article or report page from its URL, including headline, sub-headline, authors, publish date, section, tags, lead image and full article text. | $0.0022 | [https://dataguru.cc/apis/pitchbook-news-details/](https://dataguru.cc/apis/pitchbook-news-details/) |
-| [PitchBook Profile Details](#pitchbook-profile-details) | Get a company, investor or fund profile from its PitchBook profile URL, including description, quick facts, website, headquarters, industries and verticals, funding rounds, investors, investments and acquisitions, exits, competitors, subsidiaries, patents, related news and FAQs. | $0.0022 | [https://dataguru.cc/apis/pitchbook-profile-details/](https://dataguru.cc/apis/pitchbook-profile-details/) |
+| [PitchBook Latest News](#pitchbook-latest-news) | Get the latest PitchBook news articles and research reports on venture capital, private equity, M&A and credit, with headlines, topics, dates, summaries and article URLs. | $0.0088 | [https://dataguru.cc/apis/pitchbook-news-latest/](https://dataguru.cc/apis/pitchbook-news-latest/) |
+| [PitchBook News Article Details](#pitchbook-news-article-details) | Get a PitchBook news article or report page from its URL, including headline, sub-headline, authors, publish date, section, tags, lead image and full article text. | $0.0027 | [https://dataguru.cc/apis/pitchbook-news-details/](https://dataguru.cc/apis/pitchbook-news-details/) |
+| [PitchBook Profile Details](#pitchbook-profile-details) | Get a company, investor or fund profile from its PitchBook profile URL, including description, quick facts, website, headquarters, industries and verticals, funding rounds, investors, investments and acquisitions, exits, competitors, subsidiaries, patents, related news and FAQs. | $0.005 | [https://dataguru.cc/apis/pitchbook-profile-details/](https://dataguru.cc/apis/pitchbook-profile-details/) |
 | [PitchBook Profile Search](#pitchbook-profile-search) | Search PitchBook by company, investor or firm name and get matching profiles with their type, PitchBook ID, profile URL and logo. | $0.0244 | [https://dataguru.cc/apis/pitchbook-profile-search/](https://dataguru.cc/apis/pitchbook-profile-search/) |
 
 ## Quick start
@@ -46,7 +46,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get the latest PitchBook news articles and research reports on venture capital, private equity, M&A and credit, with headlines, topics, dates, summaries and article URLs.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/news/latest`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0088 per request ($8.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pitchbook-news-latest/
 - Documentation: https://dataguru.cc/documentation/pitchbook-news-latest/
@@ -127,7 +127,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a PitchBook news article or report page from its URL, including headline, sub-headline, authors, publish date, section, tags, lead image and full article text.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/news/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0027 per successful request ($2.70 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pitchbook-news-details/
 - Documentation: https://dataguru.cc/documentation/pitchbook-news-details/
@@ -215,7 +215,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get a company, investor or fund profile from its PitchBook profile URL, including description, quick facts, website, headquarters, industries and verticals, funding rounds, investors, investments and acquisitions, exits, competitors, subsidiaries, patents, related news and FAQs.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pitchbook/profiles/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.005 per successful request ($5.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pitchbook-profile-details/
 - Documentation: https://dataguru.cc/documentation/pitchbook-profile-details/

@@ -1,9 +1,9 @@
 """PitchBook scraper API: requests example.
 
 Runs DataGuru's PitchBook APIs and prints the JSON they return:
-  - PitchBook Latest News: $0.0012 per successful request ($1.20 per 1,000)
-  - PitchBook News Article Details: $0.0022 per successful request ($2.20 per 1,000)
-  - PitchBook Profile Details: $0.0022 per successful request ($2.20 per 1,000)
+  - PitchBook Latest News: $0.0088 per request ($8.80 per 1,000)
+  - PitchBook News Article Details: $0.0027 per successful request ($2.70 per 1,000)
+  - PitchBook Profile Details: $0.005 per successful request ($5.00 per 1,000)
   - PitchBook Profile Search: $0.0244 per request ($24.40 per 1,000)
 
 Setup:
